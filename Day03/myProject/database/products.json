@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Bluetooth Headphones",
+    "description": "High-quality wireless headphones with noise cancellation and 20-hour battery life.",
+    "price": 89.99,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&q=80"
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch Series 5",
+    "description": "Fitness tracking, heart rate monitor, and water-resistant smartwatch.",
+    "price": 199.50,
+    "category": "Wearables",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&q=80"
+  },
+  {
+    "id": 3,
+    "name": "Professional DSLR Camera",
+    "description": "24.2 MP DSLR camera with 4K video recording and 18-55mm lens.",
+    "price": 549.00,
+    "category": "Photography",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=500&q=80"
+  },
+  {
+    "id": 4,
+    "name": "Ergonomic Office Chair",
+    "description": "Comfortable mesh back chair with adjustable lumbar support and armrests.",
+    "price": 129.99,
+    "category": "Furniture",
+    "image": "https://images.unsplash.com/photo-1592078615290-033ee584e267?w=500&q=80"
+  },
+  {
+    "id": 5,
+    "name": "Stainless Steel Water Bottle",
+    "description": "Insulated water bottle that keeps drinks cold for 24 hours or hot for 12 hours.",
+    "price": 24.95,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500&q=80"
+  },
+  {
+    "id": 6,
+    "name": "Mechanical Gaming Keyboard",
+    "description": "RGB backlit mechanical keyboard with tactile blue switches.",
+    "price": 65.00,
+    "category": "Gaming",
+    "image": "https://images.unsplash.com/photo-1595225476474-87563907a212?w=500&q=80"
+  } 
+]
